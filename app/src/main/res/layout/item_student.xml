@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/itemStudentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Student Name"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#172554"/>
+
+    <TextView
+        android:id="@+id/itemStudentDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registration Number | Email"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:paddingTop="6dp"/>
+
+    <TextView
+        android:id="@+id/itemStudentProgramme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Programme and Department"
+        android:textSize="14sp"
+        android:textColor="#444444"
+        android:paddingTop="4dp"/>
+
+    <Button
+        android:id="@+id/deleteStudentButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Delete Student"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#D32F2F"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

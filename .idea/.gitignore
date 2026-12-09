@@ -1,0 +1,23 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Gradle files
+.gradle/
+**/build/
+
+# Android local configuration
+local.properties
+
+# Android Studio files
+.idea/
+*.iml
+
+# Signing and secret files
+*.jks
+*.keystore
+secrets.properties

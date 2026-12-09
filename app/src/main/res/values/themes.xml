@@ -1,0 +1,13 @@
+
+<resources>
+    <style name="Theme.StudentRegistrationForm"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#DCEBFA</item>
+        <item name="android:statusBarColor">#DCEBFA</item>
+        <item name="android:navigationBarColor">#DCEBFA</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+</resources>
